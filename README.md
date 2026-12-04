@@ -1,5 +1,7 @@
 # 日语 N1 真题刷题记录
 
+**中文** | [日本語](README.ja.md) | [English](README.en.md)
+
 2010-2020 年 N1 历年真题（21 场），以及我自己的作答、错题笔记和考点积累。
 
 > **错题本（网页，私有链接，仅本人可访问）**：<https://claude.ai/artifact/Y2uW6UvL6vZw3mfGwjtD8K>
